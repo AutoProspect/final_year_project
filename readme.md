@@ -1,4 +1,4 @@
-# 🚀 AI Sales Development Representative Platform
+# AI Sales Development Representative Platform
 
 <p align="center">
 AI-powered platform that automates <b>lead discovery, outreach, follow-ups, and meeting scheduling</b> using a <b>Multi-Agent AI Architecture</b>.
